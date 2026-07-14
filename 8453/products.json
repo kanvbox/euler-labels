@@ -123,5 +123,16 @@
 			"0xDc4eFB20ce286B421F6361734a2A006a1f24Af8D",
 			"0x91A9ED5d4368499B1fE41f721aB13e64760B3F05"
 		]
+	},
+	"hermes-railway-poc-base": {
+		"name": "Hermes Railway POC Base",
+		"description": "Dedicated Base proof-of-concept Euler market with cbXRP, syrupUSDC, and USDC vaults.",
+		"entity": ["hermes-railway-poc"],
+		"url": "https://euler.finance/",
+		"vaults": [
+			"0xC1dd63A9f5fa483bd712c64fBAF3DC8b8bd6C56F",
+			"0x80e73e1e9376A93E2927CDBa72C7863FD2a5960C",
+			"0x35ebbCd3D7a0C6f80630ecB9CD7808a4cdCCC786"
+		]
 	}
 }

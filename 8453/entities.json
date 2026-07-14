@@ -89,5 +89,14 @@
 		"social": {
 			"twitter": "ClearstarLabs"
 		}
+	},
+	"hermes-railway-poc": {
+		"name": "Hermes Railway POC",
+		"logo": "euler.svg",
+		"description": "Dedicated Euler Lite Railway proof-of-concept market for cbXRP, syrupUSDC, and USDC vault testing.",
+		"url": "https://euler.finance/",
+		"addresses": {
+			"0x8660921CC93F4E35551e4097b42b7876a7081CCf": "POC vault and oracle governor"
+		}
 	}
 }
